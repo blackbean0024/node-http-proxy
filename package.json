@@ -23,7 +23,7 @@
     "utile": "~0.2.1"
   },
   "devDependencies": {
-    "request": "2.14.x",
+    "request": "2.88.x",
     "vows": "0.7.x",
     "async": "0.2.x",
     "socket.io": "0.9.11",
